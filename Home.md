@@ -21,4 +21,4 @@ seed_provider:
       parameters:
           # seeds is actually a comma-delimited list of addresses.
           # Ex: "<ip1>,<ip2>,<ip3>"
-          - seeds: "172.31.9.140"
+          - seeds: "172.xx.xx.xxx"
